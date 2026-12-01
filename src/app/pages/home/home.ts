@@ -11,6 +11,19 @@ import { Footer } from '../../components/footer/footer';
 export class Home {
   projects: Project[] = [
     {
+      id: 5,
+      title: 'Cronómetro y Temporizador',
+      description: 'Cronómetro con vueltas y un temporizador de cuenta atrás usando HTML, CSS, TypeScript y manipulación del DOM.',
+      images: [
+        'img/5/Captura1.png',
+        'img/5/Captura2.png',
+        'img/5/Captura3.png',
+        'img/5/Captura4.png'
+      ],
+      repository: 'https://github.com/100-frontend-projects/5.-Cron-metro-y-temporizador.git',
+      demo: 'https://100-frontend-projects.github.io/5.-Cron-metro-y-temporizador/'
+    },
+    {
       id: 4,
       title: 'Gestor de tareas',
       description: 'Gestor de tareas para hacer anotaciones rápidas y tener seguimiento del plazo previamente registrado',
