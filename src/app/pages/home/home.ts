@@ -11,6 +11,17 @@ import { Footer } from '../../components/footer/footer';
 export class Home {
   projects: Project[] = [
     {
+      id: 6,
+      title: 'Calculadora',
+      description: 'Calculadora básica con operaciones matemáticas simples usando HTML, CSS y TypeScript.',
+      images: [
+        'img/6/Captura1.png',
+        'img/6/Captura2.png',
+      ],
+      repository: 'https://github.com/100-frontend-projects/6.-Calculadora.git',
+      demo: 'https://100-frontend-projects.github.io/6.-Calculadora/'
+    },
+    {
       id: 5,
       title: 'Cronómetro y Temporizador',
       description: 'Cronómetro con vueltas y un temporizador de cuenta atrás usando HTML, CSS, TypeScript y manipulación del DOM.',
